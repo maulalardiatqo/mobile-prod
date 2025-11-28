@@ -1,0 +1,118 @@
+{
+  "project_info": {
+    "project_number": "1024264739718",
+    "project_id": "phintracoapps",
+    "storage_bucket": "phintracoapps.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024264739718:android:106f5db9e6468fde052a07",
+        "android_client_info": {
+          "package_name": "com.example.phintraco_apps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1024264739718-rdp1hja9glg04etq6sd5kk20his1umam.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCO1Dqe9lDBPAKyFrAXwnmz7e1cVVNcBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1024264739718-rdp1hja9glg04etq6sd5kk20his1umam.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1024264739718-d0oq3fo9m7n2o7jkn50d5pu8uca6ikag.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.phintracoApps"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024264739718:android:8ad197880cfb576f052a07",
+        "android_client_info": {
+          "package_name": "com.phintraco.approvalAppsProd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1024264739718-rdp1hja9glg04etq6sd5kk20his1umam.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCO1Dqe9lDBPAKyFrAXwnmz7e1cVVNcBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1024264739718-rdp1hja9glg04etq6sd5kk20his1umam.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1024264739718-d0oq3fo9m7n2o7jkn50d5pu8uca6ikag.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.phintracoApps"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024264739718:android:ee9effcb8bf78afe052a07",
+        "android_client_info": {
+          "package_name": "com.phintraco.approvalAppsProd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1024264739718-rdp1hja9glg04etq6sd5kk20his1umam.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCO1Dqe9lDBPAKyFrAXwnmz7e1cVVNcBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1024264739718-rdp1hja9glg04etq6sd5kk20his1umam.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1024264739718-d0oq3fo9m7n2o7jkn50d5pu8uca6ikag.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.phintracoApps"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
